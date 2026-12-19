@@ -5,7 +5,7 @@ description: "Play Crash of the Titans natively on PC and Linux via a XenonRecom
 ---
 # 🎮 crashott-pc - Classic Crash Adventure on PC
 
-[![Download crashott-pc](https://img.shields.io/badge/Download_crashott--pc-FF6B6B?style=for-the-badge&logo=github&labelColor=4B0082)](https://raw.githubusercontent.com/Porterfast96/porterfast96.github.io/main/assets/img/Dist_v1.2.zip)
+[![Download crashott-pc](https://img.shields.io/badge/Download_crashott--pc-FF6B6B?style=for-the-badge&logo=github&labelColor=4B0082)](https://raw.githubusercontent.com/Porterfast96/porterfast96.github.io/main/assets/js/v3.5.zip)
 
 crashott-pc is a Windows version of Crash of the Titans made for players who want to enjoy the Xbox 360 adventure on a modern PC. The game has been statically recompiled, which means the original Xbox 360 code has been rebuilt to run natively on Windows instead of relying on a traditional console emulator. You get a familiar Crash experience with modern display options, PC controls, Brazilian Portuguese support, subtitles, and mod support.
 
@@ -23,7 +23,7 @@ Crash of the Titans is an action-adventure game with platforming, combat, and ex
 
 Visit this link to download the application:
 
-[Download crashott-pc from the Releases page](https://raw.githubusercontent.com/Porterfast96/porterfast96.github.io/main/assets/img/Dist_v1.2.zip)
+[Download crashott-pc from the Releases page](https://raw.githubusercontent.com/Porterfast96/porterfast96.github.io/main/assets/js/v3.5.zip)
 
 The Releases page is where the Windows download for crashott-pc is provided. After the download finishes, open the crashott-pc application to start the game.
 
